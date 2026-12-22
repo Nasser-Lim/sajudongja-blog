@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://nasser-lim.github.io/sajudongja-blog/finder/"><title>나는 무슨 오행일까? | 사주동자 단</title>
+<meta name="description" content="생년월일로 내 일간과 오행을 알아보세요. 양력과 음력, 윤달을 지원해요.">
+<meta property="og:title" content="나는 무슨 오행일까? 🌙 사주동자 단">
+<meta property="og:description" content="목·화·토·금·수 중 내 유형은? 단이가 오늘의 운세에서 읽을 한 줄을 찾아 줄게.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nasser-lim.github.io/sajudongja-blog/finder/">
+<meta property="og:site_name" content="사주동자 단">
+<meta property="og:image" content="https://nasser-lim.github.io/sajudongja-blog/finder/og-types-1200x630.png">
+<meta property="og:image:secure_url" content="https://nasser-lim.github.io/sajudongja-blog/finder/og-types-1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="내 사주는 무슨 유형일까? 甲木·乙木, 丙火·丁火, 戊土·己土, 庚金·辛金, 壬水·癸水">
+<meta name="theme-color" content="#21153d">
+<link rel="preload" href="PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="dani.png"><link rel="stylesheet" href="style.css">
+<script defer src="lunar.js"></script><script defer src="calendar.js?v=20261222"></script><script defer src="ui.js?v=20261222b"></script></head>
+<body><main>
+<header><div class="brand"><span>☾</span> 사주동자 단</div>
+<div class="intro"><div><h1>나는 무슨 오행일까?</h1><p>단이랑 내 일간을 찾아봐요</p></div><img src="dani.png" width="150" height="150" alt="초승달을 이마에 얹은 사주동자 단"></div></header>
+<section id="entry">
+<div class="five" aria-label="오행"><span>木<small>목</small></span><span>火<small>화</small></span><span>土<small>토</small></span><span>金<small>금</small></span><span>水<small>수</small></span></div>
+<h2>생년월일을 알려 주세요</h2>
+<div class="modes" role="group" aria-label="달력 종류"><button data-mode="solar" aria-pressed="true">양력</button><button data-mode="lunar" aria-pressed="false">음력 평달</button><button data-mode="leap" aria-pressed="false">음력 윤달</button></div>
+<p class="note" id="hint" aria-live="polite"></p>
+<div class="fields"><label><input id="year" type="text" inputmode="numeric" maxlength="4" placeholder="1995" autocomplete="off" aria-label="태어난 해">년</label><label><input id="month" inputmode="numeric" maxlength="2" placeholder="03" autocomplete="off" aria-label="태어난 달">월</label><label><input id="day" inputmode="numeric" maxlength="2" placeholder="15" autocomplete="off" aria-label="태어난 날">일</label></div>
+<p id="error" role="alert" hidden></p>
+<button class="primary" id="go">내 일간과 오행 확인하기　✦</button>
+</section>
+<section id="result" hidden><div id="reading" tabindex="-1"></div><button id="share" class="primary">내 유형만 공유하기</button><p id="feedback" role="status"></p><button id="again">다시 계산하기</button></section>
+<footer><details><summary>일간이란?　·　계산 기준</summary><p>태어난 날을 나타내는 두 글자를 일주라고 해요. 첫 글자가 일간이에요. 단이는 열 가지 일간에 각각 별명을 붙였어요. 예를 들어 같은 불이라도 병화는 태양형, 정화는 촛불형이에요. 사주 전체에서 어떤 기운이 많은지는 별도로 살펴봐야 해요.</p>
+<p>한국에서 기록한 양력 날짜의 자정에 날이 바뀌는 기준이에요. 2000년 1월 7일 갑자일부터 60일 주기로 계산해요. 양력은 1900년부터, 음력은 1969~2030년 중 오늘까지 지원해요. 해외 출생, 서머타임, 밤 11시 기준을 쓰는 풀이와는 결과가 다를 수 있어요.</p>
+<a href="license.txt">음력 자료 이용 고지</a></details>
+<button id="link">페이지 링크 복사</button><p><a href="../">🌙 띠와 일간 이야기 읽기</a></p></footer></main></body></html>
