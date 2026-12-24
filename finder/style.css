@@ -19,3 +19,53 @@ button,input{font:inherit;color:inherit;border:0;background:none;letter-spacing:
 
 @media(max-width:340px){main{padding-inline:12px}.fields label{padding-right:6px}.modes button{font-size:14px}}
 #hint{text-wrap:balance}h1{font-size:min(6.9vw,33px)}
+
+/* Character-led finder, with the original Dani artwork. */
+body{background:radial-gradient(ellipse at 50% 0,#59447680,transparent 45%),radial-gradient(circle at 8% 35%,#45347960,transparent 35%),#19132c}
+main{max-width:520px;padding:24px 20px 36px}
+header{padding:0 0 25px;background:none}
+.brand{display:flex;align-items:center;gap:8px;width:max-content;margin:auto;color:#f7db9f;text-decoration:none;font-size:15px;font-weight:700;letter-spacing:.06em}
+.intro{display:block;position:relative;margin:16px 0 0;text-align:center}
+.portrait{position:relative;width:252px;height:252px;margin:0 auto 12px;display:grid;place-items:center}
+.portrait:before{content:"";position:absolute;inset:12px;border-radius:50%;background:radial-gradient(circle,#dca8ff33,transparent 69%);box-shadow:0 0 65px #c395f924}
+.portrait:after{content:"";position:absolute;inset:14px;border:1px solid #dfbd7738;border-radius:50%;pointer-events:none}
+.intro .portrait img{position:relative;width:178px;max-width:none;height:178px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 4px #302243,0 0 0 5px #e9c97d99,0 14px 36px #08011580}
+.orbit{position:absolute;inset:0;border:1px dashed #d5b57a38;border-radius:50%;transform:rotate(-12deg)}
+.orbit span{position:absolute;display:grid;place-items:center;width:34px;height:34px;border:1px solid #f6dca440;border-radius:50%;font:600 19px Georgia,serif;box-shadow:0 3px 14px #0003;transform:rotate(12deg)}
+.orbit span:nth-child(1){left:31px;top:12px;color:#bcebd2;background:#243d37}
+.orbit span:nth-child(2){right:8px;top:55px;color:#ffd0be;background:#5a303a}
+.orbit span:nth-child(3){right:26px;bottom:19px;color:#ffe4a3;background:#57432e}
+.orbit span:nth-child(4){left:49px;bottom:0;color:#ece0ff;background:#46415b}
+.orbit span:nth-child(5){left:-12px;top:109px;color:#bfddff;background:#2b3d5b}
+.spark{position:absolute;color:#ffe7a3;text-shadow:0 0 16px #ffdb87aa;font-size:22px}.s1{left:24px;bottom:49px}.s2{right:36px;top:3px;font-size:28px}
+.eyebrow{font-size:12px!important;font-weight:600;letter-spacing:.13em;color:#e5cda8!important;margin:0 0 9px!important}
+h1{font-size:clamp(24px,6.6vw,32px);letter-spacing:-.045em;white-space:nowrap}
+.intro .whisper{margin:9px 0 0;color:#c7b9da;font-size:15px}
+section{border:1px solid #f7e7c0;box-shadow:0 18px 60px #09031566;padding:27px clamp(17px,5vw,30px);border-radius:25px}
+.five{position:relative;gap:8px;padding:2px 0 17px;border-bottom:1px solid #e8dfed;min-height:85px}
+.five span{position:relative;flex-shrink:0;width:40px;height:40px;line-height:40px;font-size:23px;box-shadow:inset 0 0 0 1px #00000009}
+.five small{line-height:1.4;margin-top:5px;font-size:12px}
+h2{font-size:20px;margin:23px 0 15px}
+.note{font-size:13px;line-height:1.65}
+.primary{position:relative;display:flex;align-items:center;justify-content:center;gap:16px;background:linear-gradient(115deg,#78519f,#55377c);font-size:16px;box-shadow:0 5px 16px #5b348a24;border:1px solid #a587bd}
+.primary:hover{background:linear-gradient(115deg,#8560ac,#64428a)}
+.primary span{color:#f9da97}
+.fields input{font-size:20px}
+footer{font-size:13px;line-height:1.8;color:#beb1d1}
+footer details{padding:12px 14px;border:1px solid #c7b6db29;border-radius:14px;text-align:left}
+footer summary{font-weight:600}
+footer>p{text-align:center}
+.result-guide{display:flex;align-items:center;justify-content:center;gap:11px;padding:0 0 18px;border-bottom:1px solid #e5ddeb}
+.result-guide img{border-radius:50%;width:54px;height:54px;border:2px solid #dcbf89;box-shadow:0 3px 12px #23143920}
+#reading .result-guide p{font-size:14px;color:#68527c;margin:0;text-align:left}
+.result-emblem{position:relative;display:grid;place-items:center;width:122px;height:122px;margin:26px auto 20px;border:1px solid #ccb68f;border-radius:50%;background:radial-gradient(circle,#fff,#f1e8f6)}
+.result-emblem:before{content:"";position:absolute;inset:8px;border:1px dashed #bca5cc;border-radius:50%}
+.result-emblem:after{content:"✦";position:absolute;top:-14px;left:48px;color:#9f7740;background:#fffcf7;font-size:20px}
+.result-emblem .seal{position:relative;width:76px;height:76px;display:grid;place-items:center;line-height:1;font-size:42px;margin:0}
+.e-result-0{border-top:4px solid #6ba484}.e-result-1{border-top:4px solid #d78870}.e-result-2{border-top:4px solid #c7a14f}.e-result-3{border-top:4px solid #aaa0bc}.e-result-4{border-top:4px solid #779bc9}
+#reading h2{font-size:clamp(21px,6vw,27px)}
+#reading aside{font-size:15px;line-height:1.8;margin-bottom:12px}
+.story-link{display:inline-block;color:#694588;font-size:14px;margin:0 0 20px;text-underline-offset:5px}
+.result-card #share{margin-top:4px}
+@media(max-width:355px){main{padding-inline:14px}.portrait{transform:scale(.9);margin-top:-10px;margin-bottom:-2px}h1{font-size:25px}.fields label{padding-right:7px}.modes button{font-size:13px}.result-guide{gap:8px}}
+@media(prefers-reduced-motion:no-preference){section{animation:appear .35s ease-out}@keyframes appear{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}}

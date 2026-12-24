@@ -44,7 +44,8 @@ el('go').onclick=()=>{
     const group=elements[k], line=types[i]
     message='🌙 사주동자 단 · 내 사주 유형은 '+line+'! '+symbols[i]+'처럼 '+meanings[k]+'을 상징해요.'
     const dst=(date>'1987-05-10'&&date<='1987-10-11')||(date>'1988-05-08'&&date<='1988-10-09')
-    el('reading').innerHTML='<span class="seal e'+k+'">'+han[i]+'</span><h2>'+line+'</h2><small>일주 '+pillar+'　|　일간 '+stems[i]+'('+han[i]+')　|　오행 '+group+'</small><p>'+symbols[i]+'처럼<br><b>'+meanings[k]+'</b>을 상징해요.</p><aside>아침·점심 운세에서 <strong>'+line+'</strong>을 찾아보세요.</aside>'+(dst?'<p class="note">서머타임 기간이에요. 새벽 0시대 출생이면 표준시로는 전날일 수 있어요.</p>':'')
+    el('result').className='result-card e-result-'+k
+    el('reading').innerHTML='<div class="result-guide"><img src="dani.png" width="64" height="64" alt="네 오행을 찾은 단이"><p>찾았다, 네 안에 머문 기운을.</p></div><div class="result-emblem"><span class="seal e'+k+'">'+han[i]+'</span></div><h2>'+line+'</h2><small>일주 '+pillar+'　|　일간 '+stems[i]+'('+han[i]+')　|　오행 '+group+'</small><p>'+symbols[i]+'처럼<br><b>'+meanings[k]+'</b>을 상징해요.</p><aside>같은 띠라도 다른 이름이 있다.<br>네가 태어난 날의 이름은 <strong>'+line.split('｜')[1]+'</strong>.</aside><a class="story-link" href="../">단이가 남긴 이야기 읽기 →</a>'+(dst?'<p class="note">서머타임 기간이에요. 새벽 0시대 출생이면 표준시로는 전날일 수 있어요.</p>':'')
     fields.forEach(f=>f.value='')
     el('entry').hidden=true
     el('result').hidden=false

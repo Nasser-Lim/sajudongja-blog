@@ -16,19 +16,23 @@
 <meta property="og:image:alt" content="내 사주는 무슨 유형일까? 甲木·乙木, 丙火·丁火, 戊土·己土, 庚金·辛金, 壬水·癸水">
 <meta name="theme-color" content="#21153d">
 <link rel="preload" href="PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" href="dani.png"><link rel="stylesheet" href="style.css">
-<script defer src="lunar.js"></script><script defer src="calendar.js?v=20261222"></script><script defer src="ui.js?v=20261222b"></script></head>
+<link rel="icon" href="dani.png"><link rel="stylesheet" href="style.css?v=20261225-dani">
+<script defer src="lunar.js"></script><script defer src="calendar.js?v=20261222"></script><script defer src="ui.js?v=20261225-dani"></script></head>
 <body><main>
-<header><div class="brand"><span>☾</span> 사주동자 단</div>
-<div class="intro"><div><h1>나는 무슨 오행일까?</h1><p>단이랑 내 일간을 찾아봐요</p></div><img src="dani.png" width="150" height="150" alt="초승달을 이마에 얹은 사주동자 단"></div></header>
+<header><a class="brand" href="../"><span>☾</span> 사주동자 단</a>
+<div class="intro">
+<div class="portrait"><div class="orbit" aria-hidden="true"><span>木</span><span>火</span><span>土</span><span>金</span><span>水</span></div><img src="dani.png" width="432" height="432" fetchpriority="high" alt="황금 초승달과 별빛 눈동자의 사주동자 단"><span class="spark s1" aria-hidden="true">✦</span><span class="spark s2" aria-hidden="true">✧</span></div>
+<p class="eyebrow">단이가 들려주는 나의 오행</p>
+<h1>나는 무슨 오행일까?</h1><p class="whisper">태어난 날에 네 이름이 있다.</p>
+</div></header>
 <section id="entry">
 <div class="five" aria-label="오행"><span>木<small>목</small></span><span>火<small>화</small></span><span>土<small>토</small></span><span>金<small>금</small></span><span>水<small>수</small></span></div>
-<h2>생년월일을 알려 주세요</h2>
+<h2>네가 태어난 날을 알려 줘</h2>
 <div class="modes" role="group" aria-label="달력 종류"><button data-mode="solar" aria-pressed="true">양력</button><button data-mode="lunar" aria-pressed="false">음력 평달</button><button data-mode="leap" aria-pressed="false">음력 윤달</button></div>
 <p class="note" id="hint" aria-live="polite"></p>
 <div class="fields"><label><input id="year" type="text" inputmode="numeric" maxlength="4" placeholder="1995" autocomplete="off" aria-label="태어난 해">년</label><label><input id="month" inputmode="numeric" maxlength="2" placeholder="03" autocomplete="off" aria-label="태어난 달">월</label><label><input id="day" inputmode="numeric" maxlength="2" placeholder="15" autocomplete="off" aria-label="태어난 날">일</label></div>
 <p id="error" role="alert" hidden></p>
-<button class="primary" id="go">내 일간과 오행 확인하기　✦</button>
+<button class="primary" id="go">내 안의 오행 만나기 <span aria-hidden="true">✦</span></button>
 </section>
 <section id="result" hidden><div id="reading" tabindex="-1"></div><button id="share" class="primary">내 유형만 공유하기</button><p id="feedback" role="status"></p><button id="again">다시 계산하기</button></section>
 <footer><details><summary>일간이란?　·　계산 기준</summary><p>태어난 날을 나타내는 두 글자를 일주라고 해요. 첫 글자가 일간이에요. 단이는 열 가지 일간에 각각 별명을 붙였어요. 예를 들어 같은 불이라도 병화는 태양형, 정화는 촛불형이에요. 사주 전체에서 어떤 기운이 많은지는 별도로 살펴봐야 해요.</p>
